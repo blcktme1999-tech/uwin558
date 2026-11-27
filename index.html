@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hans">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>下載 Uwin悠盈｜即贈 88 彩金</title>
-  <meta name="description" content="下載 Uwin悠盈 APP 即贈 88 彩金。安裝步驟在本頁，由 Telegram 客服發送安裝方式。">
+  <title data-i18n="title">下载 Uwin悠盈｜即赠 88 彩金</title>
+  <meta name="description" data-i18n-content="desc" content="下载 Uwin悠盈 APP 即赠 88 彩金。安装步骤在本页，由 Telegram 客服发送安装方式。">
   <meta name="theme-color" content="#f4f9ff">
   <link rel="icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&family=Noto+Serif+TC:wght@700;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f4f9ff;
@@ -28,8 +28,8 @@
       --sky-grad: linear-gradient(120deg, #006ed4 0%, #4c9eea 55%, #8fd0ff 100%);
       --btn-grad: linear-gradient(180deg, #3a9bf0 0%, #0a6fd6 100%);
       --shadow: 0 10px 30px rgba(21, 80, 160, 0.1);
-      --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
-      --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      --serif: "Noto Serif SC", "Songti SC", "SimSun", serif;
+      --sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
       --num: "Playfair Display", Georgia, serif;
       --max: 680px;
     }
@@ -67,7 +67,34 @@
       justify-content: space-between;
       padding: 18px 0 4px;
     }
+    html[lang="zh-Hant"] {
+      --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    }
     .brand img { height: 50px; width: auto; }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    .lang {
+      display: flex;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+    .lang button {
+      border: 0;
+      background: transparent;
+      color: var(--sky-600);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] {
+      background: var(--btn-grad);
+      color: #fff;
+    }
     .ghost {
       display: inline-flex;
       align-items: center;
@@ -626,31 +653,37 @@
 <body>
   <header class="wrap top">
     <a class="brand" href="#top"><img src="logo.png" alt="Uwin悠盈"></a>
-    <a class="ghost" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.9 10.5c-1.2.5-1.2 1.9 0 2.3l4.6 1.4 1.8 5.5c.3 1 1.5 1.2 2.2.5l2.6-2.5 4.9 3.6c.9.6 2 .1 2.2-.9L23 4.7c.2-1.1-.4-1.8-1.4-1.4ZM9.6 14.1l8.6-7.6-6.9 8.9-.3 3.1-1.4-4.4Z"/></svg>
-      客服
-    </a>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="语言">
+        <button type="button" data-set-lang="zh-Hant" aria-pressed="false">繁體</button>
+        <button type="button" data-set-lang="zh-Hans" aria-pressed="true">简体</button>
+      </div>
+      <a class="ghost" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.9 10.5c-1.2.5-1.2 1.9 0 2.3l4.6 1.4 1.8 5.5c.3 1 1.5 1.2 2.2.5l2.6-2.5 4.9 3.6c.9.6 2 .1 2.2-.9L23 4.7c.2-1.1-.4-1.8-1.4-1.4ZM9.6 14.1l8.6-7.6-6.9 8.9-.3 3.1-1.4-4.4Z"/></svg>
+        <span data-i18n="service">客服</span>
+      </a>
+    </div>
   </header>
 
   <main id="top">
     <section class="wrap hero">
-      <p class="eyebrow">即日起 ‧ APP 下載活動</p>
-      <h1>下載 APP<br><span class="sky-text">即贈彩金</span></h1>
+      <p class="eyebrow" data-i18n="eyebrow">即日起 · APP 下载活动</p>
+      <h1><span data-i18n="h1a">下载 APP</span><br><span class="sky-text" data-i18n="h1b">即赠彩金</span></h1>
 
-      <a class="coupon" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer" aria-label="領取 88 彩金">
+      <a class="coupon" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer" data-i18n-aria="couponAria" aria-label="领取 88 彩金">
         <div class="coupon-main">
-          <span class="coupon-tag">APP 專屬好禮</span>
-          <div class="coupon-value"><b>88</b><span>彩金</span></div>
+          <span class="coupon-tag" data-i18n="couponTag">APP 专属好礼</span>
+          <div class="coupon-value"><b>88</b><span data-i18n="bonus">彩金</span></div>
         </div>
         <div class="coupon-stub">
           <i class="coin icon-mask" aria-hidden="true"></i>
           <i class="gift icon-mask" aria-hidden="true"></i>
-          <small>歡迎光臨</small>
-          <em>立即領取</em>
+          <small data-i18n="welcome">欢迎光临</small>
+          <em data-i18n="claimNow">立即领取</em>
         </div>
       </a>
 
-      <p class="lede">下載 Uwin悠盈 APP，享有 <strong>88 彩金</strong>。<br>開啟 Telegram，由客服發送安裝方式。</p>
+      <p class="lede" data-i18n-html="lede">下载 Uwin悠盈 APP，享有 <strong>88 彩金</strong>。<br>打开 Telegram，由客服发送安装方式。</p>
 
       <div class="ctas">
         <a class="btn btn-primary" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">
@@ -658,155 +691,155 @@
             <rect x="7" y="2.5" width="10" height="19" rx="2.4" stroke="currentColor" stroke-width="1.8"/>
             <path d="M11 18.5h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
           </svg>
-          iPhone / iOS 下載
+          <span data-i18n="dlIos">iPhone / iOS 下载</span>
         </a>
-        <a class="btn btn-outline" href="#ios">先看 iPhone 安裝教學 ↓</a>
+        <a class="btn btn-outline" href="#ios" data-i18n="seeGuide">先看 iPhone 安装教程 ↓</a>
       </div>
 
       <ul class="assure">
-        <li><b>1 倍流水</b>即可申請提款</li>
-        <li><b>iPhone</b>Safari 安裝</li>
-        <li><b>客服協助</b>Telegram 安裝</li>
+        <li><b data-i18n="a1b">1 倍流水</b><span data-i18n="a1s">即可申请提款</span></li>
+        <li><b>iPhone</b><span data-i18n="a2s">Safari 安装</span></li>
+        <li><b data-i18n="a3b">客服协助</b><span data-i18n="a3s">Telegram 安装</span></li>
       </ul>
-      <p class="hint">按鈕沒反應？<a href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">直接聯繫 @UWin16888</a></p>
+      <p class="hint"><span data-i18n="hint">按钮没反应？</span><a href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer" data-i18n="hintLink">直接联系 @UWin16888</a></p>
     </section>
 
     <section class="wrap" aria-labelledby="games-title">
       <p class="kicker">GAMES</p>
-      <h2 id="games-title">熱門遊戲</h2>
+      <h2 id="games-title" data-i18n="gamesTitle">热门游戏</h2>
       <div class="games">
         <figure><img src="game-hot-1.png" alt="虎小妹"><figcaption>虎小妹</figcaption></figure>
         <figure><img src="game-hot-2.png" alt="Sugar Teddy"><figcaption>Sugar Teddy</figcaption></figure>
         <figure><img src="game-hot-3.png" alt="Stairs"><figcaption>Stairs</figcaption></figure>
-        <figure><img src="game-egame.png" alt="電子"><figcaption>電子</figcaption></figure>
-        <figure><img src="game-live.png" alt="真人"><figcaption>真人</figcaption></figure>
-        <figure><img src="game-sport.png" alt="體育"><figcaption>體育</figcaption></figure>
-        <figure><img src="game-marble.png" alt="彈珠"><figcaption>彈珠</figcaption></figure>
-        <figure><img src="game-lottery.png" alt="彩票"><figcaption>彩票</figcaption></figure>
+        <figure><img src="game-egame.png" data-i18n-alt="gElec" alt="电子"><figcaption data-i18n="gElec">电子</figcaption></figure>
+        <figure><img src="game-live.png" data-i18n-alt="gLive" alt="真人"><figcaption data-i18n="gLive">真人</figcaption></figure>
+        <figure><img src="game-sport.png" data-i18n-alt="gSport" alt="体育"><figcaption data-i18n="gSport">体育</figcaption></figure>
+        <figure><img src="game-marble.png" data-i18n-alt="gMarble" alt="弹珠"><figcaption data-i18n="gMarble">弹珠</figcaption></figure>
+        <figure><img src="game-lottery.png" data-i18n-alt="gLottery" alt="彩票"><figcaption data-i18n="gLottery">彩票</figcaption></figure>
       </div>
     </section>
 
     <section class="wrap" id="ios">
       <p class="kicker">IPHONE</p>
-      <h2>iPhone 安裝教學</h2>
-      <p class="intro">客服在 Telegram 傳送安裝連結後，用 Safari 依序完成。iOS 需要多一步信任開發者。</p>
+      <h2 data-i18n="iosTitle">iPhone 安装教程</h2>
+      <p class="intro" data-i18n="iosIntro">客服在 Telegram 发送安装链接后，用 Safari 按顺序完成。iOS 需要多一步信任开发者。</p>
 
       <div class="steps">
         <article class="step">
           <div class="device" aria-hidden="true"><div class="screen"><span>Safari</span></div></div>
           <div>
             <span class="idx">STEP 01</span>
-            <h3>只用 Safari 打開連結</h3>
-            <p>在 Telegram 收到連結後，若目前不是 Safari，先複製網址，貼到 Safari 的網址列再打開。</p>
+            <h3 data-i18n="s1t">只用 Safari 打开链接</h3>
+            <p data-i18n="s1p">在 Telegram 收到链接后，如果当前不是 Safari，先复制网址，贴到 Safari 的地址栏再打开。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen"><b class="key">安裝</b></div></div>
+          <div class="device" aria-hidden="true"><div class="screen"><b class="key" data-i18n="uiInstall">安装</b></div></div>
           <div>
             <span class="idx">STEP 02</span>
-            <h3>按下安裝</h3>
-            <p>Safari 詢問是否安裝時，點「安裝」。取消後可以再點一次連結。</p>
+            <h3 data-i18n="s2t">按下安装</h3>
+            <p data-i18n="s2p">Safari 询问是否安装时，点「安装」。取消后可以再点一次链接。</p>
           </div>
         </article>
         <article class="step">
           <div class="device" aria-hidden="true"><div class="screen"><i class="spin"></i></div></div>
           <div>
             <span class="idx">STEP 03</span>
-            <h3>等主畫面圖示完成</h3>
-            <p>回到主畫面。圖示還在轉圈時先不要點，載入結束再打開。</p>
+            <h3 data-i18n="s3t">等主画面图标完成</h3>
+            <p data-i18n="s3p">回到主屏幕。图标还在转圈时先不要点，加载结束后再打开。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen"><b class="warn">!</b><span>先關閉</span></div></div>
+          <div class="device" aria-hidden="true"><div class="screen"><b class="warn">!</b><span data-i18n="uiClose">先关闭</span></div></div>
           <div>
             <span class="idx">STEP 04</span>
-            <h3>先關閉信任提示</h3>
-            <p>第一次打開若出現「未受信任的企業級開發者」，先關掉。接著到設定裡完成信任。</p>
+            <h3 data-i18n="s4t">先关闭信任提示</h3>
+            <p data-i18n="s4p">第一次打开若出现「未受信任的企业级开发者」，先关掉。接着到设置里完成信任。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen list"><i>設定</i><i class="on">一般</i><i>螢幕</i></div></div>
+          <div class="device" aria-hidden="true"><div class="screen list"><i data-i18n="uiSettings">设置</i><i class="on" data-i18n="uiGeneral">通用</i><i data-i18n="uiDisplay">屏幕</i></div></div>
           <div>
             <span class="idx">STEP 05</span>
-            <h3>打開設定裡的一般</h3>
-            <p>進入「設定」，點「一般」。</p>
+            <h3 data-i18n="s5t">打开设置里的通用</h3>
+            <p data-i18n="s5p">进入「设置」，点「通用」。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen list"><i>一般</i><i class="on">裝置管理</i><i>關於</i></div></div>
+          <div class="device" aria-hidden="true"><div class="screen list"><i data-i18n="uiGeneral">通用</i><i class="on" data-i18n="uiDevice">设备管理</i><i data-i18n="uiAbout">关于</i></div></div>
           <div>
             <span class="idx">STEP 06</span>
-            <h3>進入 VPN 與裝置管理</h3>
-            <p>在一般頁面往下找「VPN 與裝置管理」，點進去。</p>
+            <h3 data-i18n="s6t">进入 VPN 与设备管理</h3>
+            <p data-i18n="s6p">在通用页面往下找「VPN 与设备管理」，点进去。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen list"><i>企業級 App</i><i class="on">開發者</i></div></div>
+          <div class="device" aria-hidden="true"><div class="screen list"><i data-i18n="uiEnt">企业级 App</i><i class="on" data-i18n="uiDev">开发者</i></div></div>
           <div>
             <span class="idx">STEP 07</span>
-            <h3>點開企業級 App</h3>
-            <p>在「企業級 App」底下點開那一則開發者。名稱以客服提供的為準。</p>
+            <h3 data-i18n="s7t">点开企业级 App</h3>
+            <p data-i18n="s7p">在「企业级 App」下面点开那一条开发者。名称以客服提供的为准。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen"><b class="pill">信任</b></div></div>
+          <div class="device" aria-hidden="true"><div class="screen"><b class="pill" data-i18n="uiTrust">信任</b></div></div>
           <div>
             <span class="idx">STEP 08</span>
-            <h3>信任這位開發者</h3>
-            <p>點「信任」，並在下一個視窗再確認一次。</p>
+            <h3 data-i18n="s8t">信任这位开发者</h3>
+            <p data-i18n="s8p">点「信任」，并在下一个窗口再确认一次。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen"><span>重新啟動</span></div></div>
+          <div class="device" aria-hidden="true"><div class="screen"><span data-i18n="uiRestart">重新启动</span></div></div>
           <div>
             <span class="idx">STEP 09</span>
-            <h3>允許並重新啟動</h3>
-            <p>若出現「允許並重新啟動」，點下去。手機會重新開機，信任才會生效。</p>
+            <h3 data-i18n="s9t">允许并重新启动</h3>
+            <p data-i18n="s9p">若出现「允许并重新启动」，点下去。手机会重新开机，信任才会生效。</p>
           </div>
         </article>
         <article class="step">
-          <div class="device" aria-hidden="true"><div class="screen"><b class="check">✓</b><span>開啟</span></div></div>
+          <div class="device" aria-hidden="true"><div class="screen"><b class="check">✓</b><span data-i18n="uiOpen">打开</span></div></div>
           <div>
             <span class="idx">STEP 10</span>
-            <h3>打開 Uwin悠盈</h3>
-            <p>開機後回到主畫面，直接打開 App，再向客服申請 88 彩金。</p>
+            <h3 data-i18n="s10t">打开 Uwin悠盈</h3>
+            <p data-i18n="s10p">开机后回到主屏幕，直接打开 App，再向客服申请 88 彩金。</p>
           </div>
         </article>
       </div>
     </section>
 
     <section class="wrap" id="rules">
-      <p class="kicker">活動說明</p>
-      <h2>88 彩金怎麼領</h2>
+      <p class="kicker" data-i18n="rulesKicker">活动说明</p>
+      <h2 data-i18n="rulesTitle">88 彩金怎么领</h2>
       <div class="rules">
         <article class="rule">
-          <b>活動內容</b>
-          <p>即日起，下載 Uwin悠盈 APP 享有 88 彩金。</p>
+          <b data-i18n="r1t">活动内容</b>
+          <p data-i18n="r1p">即日起，下载 Uwin悠盈 APP 享有 88 彩金。</p>
         </article>
         <article class="rule">
-          <b>獎金規則</b>
-          <p>所有獎金（含彩金）皆須完成 1 倍有效流水後，方可申請提款。</p>
+          <b data-i18n="r2t">奖金规则</b>
+          <p data-i18n="r2p">所有奖金（含彩金）皆须完成 1 倍有效流水后，方可申请提款。</p>
         </article>
         <article class="rule">
-          <b>申請方式</b>
-          <p>Telegram 客服：<a href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">@UWin16888</a></p>
+          <b data-i18n="r3t">申请方式</b>
+          <p><span data-i18n="r3p">Telegram 客服：</span><a href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">@UWin16888</a></p>
         </article>
       </div>
       <div class="fine">
-        <p>同一姓名、電話、裝置、IP、錢包地址僅可參加一次。</p>
-        <p>若發現多帳號操作、惡意套利、異常投注、對打、無風險投注、重複帳號或團隊套利等行為，平台有權取消<span class="keep">資格</span>並回收獎金。</p>
-        <p>Uwin悠盈保留修改、終止活動與最終審核之權利。請理性遊戲，未滿 18 歲請勿參與。</p>
+        <p data-i18n="f1">同一姓名、电话、设备、IP、钱包地址仅可参加一次。</p>
+        <p data-i18n-html="f2">若发现多账号操作、恶意套利、异常投注、对打、无风险投注、重复账号或团队套利等行为，平台有权取消<span class="keep">资格</span>并回收奖金。</p>
+        <p data-i18n="f3">Uwin悠盈保留修改、终止活动与最终审核之权利。请理性游戏，未满 18 岁请勿参与。</p>
       </div>
     </section>
 
     <section class="wrap">
       <div class="end">
-        <p class="kicker">開始領取</p>
-        <h2>領取 88 彩金</h2>
-        <p>聯繫客服取得 iPhone 安裝連結，照上方教學完成安裝。</p>
+        <p class="kicker" data-i18n="endKicker">开始领取</p>
+        <h2 data-i18n="endTitle">领取 88 彩金</h2>
+        <p data-i18n="endP">联系客服取得 iPhone 安装链接，照上方教程完成安装。</p>
         <a class="btn btn-white" href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.9 10.5c-1.2.5-1.2 1.9 0 2.3l4.6 1.4 1.8 5.5c.3 1 1.5 1.2 2.2.5l2.6-2.5 4.9 3.6c.9.6 2 .1 2.2-.9L23 4.7c.2-1.1-.4-1.8-1.4-1.4ZM9.6 14.1l8.6-7.6-6.9 8.9-.3 3.1-1.4-4.4Z"/></svg>
-          打開 Telegram 客服
+          <span data-i18n="endBtn">打开 Telegram 客服</span>
         </a>
       </div>
     </section>
@@ -814,16 +847,217 @@
 
   <div class="dock">
     <div>
-      <b>下載即贈 88</b>
+      <b data-i18n="dockTitle">下载即赠 88</b>
       <small>Telegram @UWin16888</small>
     </div>
     <a href="https://t.me/UWin16888" target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 3.3 2.9 10.5c-1.2.5-1.2 1.9 0 2.3l4.6 1.4 1.8 5.5c.3 1 1.5 1.2 2.2.5l2.6-2.5 4.9 3.6c.9.6 2 .1 2.2-.9L23 4.7c.2-1.1-.4-1.8-1.4-1.4ZM9.6 14.1l8.6-7.6-6.9 8.9-.3 3.1-1.4-4.4Z"/></svg>
-      聯繫客服
+      <span data-i18n="dockBtn">联系客服</span>
     </a>
   </div>
 
   <script>
+    const I18N = {
+      "zh-Hans": {
+        title: "下载 Uwin悠盈｜即赠 88 彩金",
+        desc: "下载 Uwin悠盈 APP 即赠 88 彩金。安装步骤在本页，由 Telegram 客服发送安装方式。",
+        service: "客服",
+        eyebrow: "即日起 · APP 下载活动",
+        h1a: "下载 APP",
+        h1b: "即赠彩金",
+        couponAria: "领取 88 彩金",
+        couponTag: "APP 专属好礼",
+        bonus: "彩金",
+        welcome: "欢迎光临",
+        claimNow: "立即领取",
+        lede: "下载 Uwin悠盈 APP，享有 <strong>88 彩金</strong>。<br>打开 Telegram，由客服发送安装方式。",
+        dlIos: "iPhone / iOS 下载",
+        seeGuide: "先看 iPhone 安装教程 ↓",
+        a1b: "1 倍流水",
+        a1s: "即可申请提款",
+        a2s: "Safari 安装",
+        a3b: "客服协助",
+        a3s: "Telegram 安装",
+        hint: "按钮没反应？",
+        hintLink: "直接联系 @UWin16888",
+        gamesTitle: "热门游戏",
+        gElec: "电子",
+        gLive: "真人",
+        gSport: "体育",
+        gMarble: "弹珠",
+        gLottery: "彩票",
+        iosTitle: "iPhone 安装教程",
+        iosIntro: "客服在 Telegram 发送安装链接后，用 Safari 按顺序完成。iOS 需要多一步信任开发者。",
+        s1t: "只用 Safari 打开链接",
+        s1p: "在 Telegram 收到链接后，如果当前不是 Safari，先复制网址，贴到 Safari 的地址栏再打开。",
+        s2t: "按下安装",
+        s2p: "Safari 询问是否安装时，点「安装」。取消后可以再点一次链接。",
+        s3t: "等主画面图标完成",
+        s3p: "回到主屏幕。图标还在转圈时先不要点，加载结束后再打开。",
+        s4t: "先关闭信任提示",
+        s4p: "第一次打开若出现「未受信任的企业级开发者」，先关掉。接着到设置里完成信任。",
+        s5t: "打开设置里的通用",
+        s5p: "进入「设置」，点「通用」。",
+        s6t: "进入 VPN 与设备管理",
+        s6p: "在通用页面往下找「VPN 与设备管理」，点进去。",
+        s7t: "点开企业级 App",
+        s7p: "在「企业级 App」下面点开那一条开发者。名称以客服提供的为准。",
+        s8t: "信任这位开发者",
+        s8p: "点「信任」，并在下一个窗口再确认一次。",
+        s9t: "允许并重新启动",
+        s9p: "若出现「允许并重新启动」，点下去。手机会重新开机，信任才会生效。",
+        s10t: "打开 Uwin悠盈",
+        s10p: "开机后回到主屏幕，直接打开 App，再向客服申请 88 彩金。",
+        uiSettings: "设置",
+        uiGeneral: "通用",
+        uiDisplay: "屏幕",
+        uiDevice: "设备管理",
+        uiAbout: "关于",
+        uiEnt: "企业级 App",
+        uiDev: "开发者",
+        uiTrust: "信任",
+        uiInstall: "安装",
+        uiClose: "先关闭",
+        uiRestart: "重新启动",
+        uiOpen: "打开",
+        rulesKicker: "活动说明",
+        rulesTitle: "88 彩金怎么领",
+        r1t: "活动内容",
+        r1p: "即日起，下载 Uwin悠盈 APP 享有 88 彩金。",
+        r2t: "奖金规则",
+        r2p: "所有奖金（含彩金）皆须完成 1 倍有效流水后，方可申请提款。",
+        r3t: "申请方式",
+        r3p: "Telegram 客服：",
+        f1: "同一姓名、电话、设备、IP、钱包地址仅可参加一次。",
+        f2: "若发现多账号操作、恶意套利、异常投注、对打、无风险投注、重复账号或团队套利等行为，平台有权取消<span class=\"keep\">资格</span>并回收奖金。",
+        f3: "Uwin悠盈保留修改、终止活动与最终审核之权利。请理性游戏，未满 18 岁请勿参与。",
+        endKicker: "开始领取",
+        endTitle: "领取 88 彩金",
+        endP: "联系客服取得 iPhone 安装链接，照上方教程完成安装。",
+        endBtn: "打开 Telegram 客服",
+        dockTitle: "下载即赠 88",
+        dockBtn: "联系客服"
+      },
+      "zh-Hant": {
+        title: "下載 Uwin悠盈｜即贈 88 彩金",
+        desc: "下載 Uwin悠盈 APP 即贈 88 彩金。安裝步驟在本頁，由 Telegram 客服發送安裝方式。",
+        service: "客服",
+        eyebrow: "即日起 · APP 下載活動",
+        h1a: "下載 APP",
+        h1b: "即贈彩金",
+        couponAria: "領取 88 彩金",
+        couponTag: "APP 專屬好禮",
+        bonus: "彩金",
+        welcome: "歡迎光臨",
+        claimNow: "立即領取",
+        lede: "下載 Uwin悠盈 APP，享有 <strong>88 彩金</strong>。<br>開啟 Telegram，由客服發送安裝方式。",
+        dlIos: "iPhone / iOS 下載",
+        seeGuide: "先看 iPhone 安裝教學 ↓",
+        a1b: "1 倍流水",
+        a1s: "即可申請提款",
+        a2s: "Safari 安裝",
+        a3b: "客服協助",
+        a3s: "Telegram 安裝",
+        hint: "按鈕沒反應？",
+        hintLink: "直接聯繫 @UWin16888",
+        gamesTitle: "熱門遊戲",
+        gElec: "電子",
+        gLive: "真人",
+        gSport: "體育",
+        gMarble: "彈珠",
+        gLottery: "彩票",
+        iosTitle: "iPhone 安裝教學",
+        iosIntro: "客服在 Telegram 傳送安裝連結後，用 Safari 依序完成。iOS 需要多一步信任開發者。",
+        s1t: "只用 Safari 打開連結",
+        s1p: "在 Telegram 收到連結後，若目前不是 Safari，先複製網址，貼到 Safari 的網址列再打開。",
+        s2t: "按下安裝",
+        s2p: "Safari 詢問是否安裝時，點「安裝」。取消後可以再點一次連結。",
+        s3t: "等主畫面圖示完成",
+        s3p: "回到主畫面。圖示還在轉圈時先不要點，載入結束再打開。",
+        s4t: "先關閉信任提示",
+        s4p: "第一次打開若出現「未受信任的企業級開發者」，先關掉。接著到設定裡完成信任。",
+        s5t: "打開設定裡的一般",
+        s5p: "進入「設定」，點「一般」。",
+        s6t: "進入 VPN 與裝置管理",
+        s6p: "在一般頁面往下找「VPN 與裝置管理」，點進去。",
+        s7t: "點開企業級 App",
+        s7p: "在「企業級 App」底下點開那一則開發者。名稱以客服提供的為準。",
+        s8t: "信任這位開發者",
+        s8p: "點「信任」，並在下一個視窗再確認一次。",
+        s9t: "允許並重新啟動",
+        s9p: "若出現「允許並重新啟動」，點下去。手機會重新開機，信任才會生效。",
+        s10t: "打開 Uwin悠盈",
+        s10p: "開機後回到主畫面，直接打開 App，再向客服申請 88 彩金。",
+        uiSettings: "設定",
+        uiGeneral: "一般",
+        uiDisplay: "螢幕",
+        uiDevice: "裝置管理",
+        uiAbout: "關於",
+        uiEnt: "企業級 App",
+        uiDev: "開發者",
+        uiTrust: "信任",
+        uiInstall: "安裝",
+        uiClose: "先關閉",
+        uiRestart: "重新啟動",
+        uiOpen: "開啟",
+        rulesKicker: "活動說明",
+        rulesTitle: "88 彩金怎麼領",
+        r1t: "活動內容",
+        r1p: "即日起，下載 Uwin悠盈 APP 享有 88 彩金。",
+        r2t: "獎金規則",
+        r2p: "所有獎金（含彩金）皆須完成 1 倍有效流水後，方可申請提款。",
+        r3t: "申請方式",
+        r3p: "Telegram 客服：",
+        f1: "同一姓名、電話、裝置、IP、錢包地址僅可參加一次。",
+        f2: "若發現多帳號操作、惡意套利、異常投注、對打、無風險投注、重複帳號或團隊套利等行為，平台有權取消<span class=\"keep\">資格</span>並回收獎金。",
+        f3: "Uwin悠盈保留修改、終止活動與最終審核之權利。請理性遊戲，未滿 18 歲請勿參與。",
+        endKicker: "開始領取",
+        endTitle: "領取 88 彩金",
+        endP: "聯繫客服取得 iPhone 安裝連結，照上方教學完成安裝。",
+        endBtn: "打開 Telegram 客服",
+        dockTitle: "下載即贈 88",
+        dockBtn: "聯繫客服"
+      }
+    };
+
+    function applyLang(lang) {
+      const dict = I18N[lang] || I18N["zh-Hans"];
+      document.documentElement.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const value = dict[el.dataset.i18n];
+        if (value != null) el.textContent = value;
+      });
+      document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const value = dict[el.dataset.i18nHtml];
+        if (value != null) el.innerHTML = value;
+      });
+      document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+        const value = dict[el.dataset.i18nAria];
+        if (value != null) el.setAttribute("aria-label", value);
+      });
+      document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+        const value = dict[el.dataset.i18nAlt];
+        if (value != null) el.alt = value;
+      });
+      document.querySelectorAll("[data-i18n-content]").forEach((el) => {
+        const value = dict[el.dataset.i18nContent];
+        if (value != null) el.setAttribute("content", value);
+      });
+      document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+        const on = btn.dataset.setLang === lang;
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      try { localStorage.setItem("uwin-lang", lang); } catch (e) {}
+    }
+
+    const saved = (() => {
+      try { return localStorage.getItem("uwin-lang"); } catch (e) { return null; }
+    })();
+    applyLang(saved === "zh-Hant" ? "zh-Hant" : "zh-Hans");
+    document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => applyLang(btn.dataset.setLang));
+    });
+
     const dock = document.querySelector(".dock");
     const ctas = document.querySelector(".ctas");
     if (dock && ctas && "IntersectionObserver" in window) {
